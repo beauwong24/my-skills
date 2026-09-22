@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d178a665-c942-4ae1-982f-025d7cb72979",
+  "path": "frontend-design",
+  "path_key": "frontend-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "anthropics/skills/frontend-design",
+    "subpath": "skills\\frontend-design",
+    "branch": null
+  }
+}
